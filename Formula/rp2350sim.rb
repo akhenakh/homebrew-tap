@@ -5,8 +5,8 @@ class Rp2350sim < Formula
   desc "RP2350 emulator with a desktop UI"
   homepage "https://github.com/akhenakh/rp2350sim"
   # Apple Silicon is the default; on_intel overrides it.
-  url "https://github.com/akhenakh/rp2350sim/releases/download/v0.6.0/rp2350sim_0.6.0_darwin_arm64.tar.gz"
-  sha256 "3188b9d4f32ec446247f1b398d9db8f9eefda97a619bc317991f19ebb655d43c"
+  url "https://github.com/akhenakh/rp2350sim/releases/download/v0.7.0/rp2350sim_0.7.0_darwin_arm64.tar.gz"
+  sha256 "6229e3e29872257bba61f725dc4cb001a2c8e00474616370bec7270306cf706d"
   license "Apache-2.0"
 
   # Homebrew on Linux is not supported; Linux users install the release
@@ -15,8 +15,8 @@ class Rp2350sim < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/akhenakh/rp2350sim/releases/download/v0.6.0/rp2350sim_0.6.0_darwin_amd64.tar.gz"
-      sha256 "05d8baad559f3363fac5f98c0a0f7df3ff49a060bbc86ead54a92a3851796b0f"
+      url "https://github.com/akhenakh/rp2350sim/releases/download/v0.7.0/rp2350sim_0.7.0_darwin_amd64.tar.gz"
+      sha256 "6fc7ae73ce8667b5e2d3374daed8b10eefa365075a7f446141153895b0d4ad85"
     end
   end
 
